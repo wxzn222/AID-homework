@@ -60,7 +60,7 @@ py -3.12 -m venv .venv
 - 不提交 `.venv`、Python 缓存与临时文件。
 - 类别使用中性标记 `class_0` / `class_1`，不做行业语义假设。
 
-## 实验 02～05
+## 实验 02～06
 
 | 实验 | 工作目录 | 主要内容 | 关键结果 |
 | :-- | :-- | :-- | :-- |
@@ -68,5 +68,6 @@ py -3.12 -m venv .venv
 | 03 | `03. CNN迁移学习图像分类/实验03_cnn_transfer_work` | ResNet18 迁移学习，冻结骨干与部分微调对比 | 冻结 Accuracy 0.784；部分微调 Accuracy 0.834 |
 | 04 | `04. 推荐系统与排序评价/实验04_recsys_work` | MovieLens 100K、ItemCF 与流行度基线、Top-K 排序评价 | ItemCF Recall@10 0.085987、NDCG@10 0.044131 |
 | 05 | `05. Transformer与大语言模型推理基础/实验05_transformer_llm_work` | Qwen2.5-0.5B CPU 推理、token、解码、上下文裁剪与结构化校验 | Pydantic 校验 PASS；在线 API 因缺少配置为 SKIP |
+| 06 | `06. 文本嵌入与RAG知识库问答/实验06_rag_2410311411` | 资料切分、嵌入、向量检索、门控拒答、引用与 RAG 评价 | K=3/5 Hit@K=1.000、Recall@K=1.000；拒答与引用完整率 1.000 |
 
 每个实验目录均包含个人工作副本和对应 Word/PDF 报告。`outputs/` 中保留本人运行产生的指标、图表和模型文件；数据集、`.venv`、`hf_cache` 与 Python 缓存不提交。
