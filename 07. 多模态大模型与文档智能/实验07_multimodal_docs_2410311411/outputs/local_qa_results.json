@@ -1,0 +1,23 @@
+[
+  {
+    "source_file": "receipt_01.png",
+    "question": "这张票据的地点、总额和币种是什么？",
+    "answer": "地点 BUILDING-A，总额 58.60 CNY。",
+    "evidence_lines": [
+      "TOTAL: 58.60",
+      "CURRENCY: CNY",
+      "LOCATION: BUILDING-A"
+    ]
+  },
+  {
+    "source_file": "schedule_01.png",
+    "question": "这门课由谁授课，何时、在哪里上课？",
+    "answer": "LI MING 授课，2026-09-03 14:00-15:40，地点 LAB-301。",
+    "evidence_lines": [
+      "DATE: 2026-09-03",
+      "TEACHER: LI MING",
+      "TIME: 14:00-15:40",
+      "LOCATION: LAB-301"
+    ]
+  }
+]

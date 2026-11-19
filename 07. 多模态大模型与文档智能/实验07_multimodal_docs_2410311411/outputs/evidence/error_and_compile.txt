@@ -1,0 +1,49 @@
+﻿PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\error_demo.py
+error_kinds=['format', 'hallucination', 'mismatch', 'missing']
+{
+  "documents": 4,
+  "expected_fields": 26,
+  "field_accuracy": 0.8846,
+  "completeness": 0.9615,
+  "format_validity": 0.5,
+  "hallucinated_fields": 1,
+  "errors": [
+    {
+      "file": "receipt_01.png",
+      "kind": "missing",
+      "field": "vendor"
+    },
+    {
+      "file": "receipt_01.png",
+      "kind": "format",
+      "error": "1 validation error for DocumentRecord\n  Value error, missing required field for receipt [type=value_error, input_value={'document_type': 'receip...location': 'BUILDING-A'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    },
+    {
+      "file": "receipt_02.png",
+      "kind": "mismatch",
+      "field": "total",
+      "gold": "36.00",
+      "pred": "38.00"
+    },
+    {
+      "file": "schedule_01.png",
+      "kind": "hallucination",
+      "field": "currency",
+      "pred": "CNY"
+    },
+    {
+      "file": "schedule_02.png",
+      "kind": "mismatch",
+      "field": "date",
+      "gold": "2026-09-05",
+      "pred": "2026/09/05"
+    },
+    {
+      "file": "schedule_02.png",
+      "kind": "format",
+      "error": "1 validation error for DocumentRecord\ndate\n  Value error, time data '2026/09/05' does not match format '%Y-%m-%d' [type=value_error, input_value='2026/09/05', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error"
+    }
+  ]
+}
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe -m compileall -q .
+compileall=PASS

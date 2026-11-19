@@ -1,0 +1,7 @@
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\run_api.py
+payloads=2
+message_roles=['system', 'user']
+content_types=['text', 'image_url']
+data_url_prefixes=['data:image/png;base64,iVBORw0K', 'data:image/png;base64,iVBORw0K']
+api_status=SKIPPED
+未发送网络请求

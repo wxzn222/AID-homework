@@ -1,0 +1,38 @@
+﻿PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe generate_data.py
+generated=receipt_01.png size=(1200, 820)
+generated=receipt_02.png size=(1200, 820)
+generated=schedule_01.png size=(1200, 820)
+generated=schedule_02.png size=(1200, 820)
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe preprocess.py
+preprocessed=receipt_01.png mode=L size=(1200, 820)
+preprocessed=receipt_02.png mode=L size=(1200, 820)
+preprocessed=schedule_01.png mode=L size=(1200, 820)
+preprocessed=schedule_02.png mode=L size=(1200, 820)
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe local_ocr.py
+ocr=receipt_01.png lines=8 seconds=0.771
+ocr=receipt_02.png lines=8 seconds=0.510
+ocr=schedule_01.png lines=7 seconds=0.692
+ocr=schedule_02.png lines=7 seconds=0.693
+onnx_device=CPU max_rss_mb=145.168
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe extract_fields.py
+validated=receipt_01.png type=receipt
+validated=receipt_02.png type=receipt
+validated=schedule_01.png type=course_schedule
+validated=schedule_02.png type=course_schedule
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe local_qa.py
+question=这张票据的地点、总额和币种是什么？
+answer=地点 BUILDING-A，总额 58.60 CNY。
+evidence=['TOTAL: 58.60', 'CURRENCY: CNY', 'LOCATION: BUILDING-A']
+question=这门课由谁授课，何时、在哪里上课？
+answer=LI MING 授课，2026-09-03 14:00-15:40，地点 LAB-301。
+evidence=['DATE: 2026-09-03', 'TEACHER: LI MING', 'TIME: 14:00-15:40', 'LOCATION: LAB-301']
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe parser_smoke.py
+receipt 58.60 BUILDING-A
+地点 BUILDING-A，总额 58.60 CNY。 3
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe run_api.py
+payloads=2
+message_roles=['system', 'user']
+content_types=['text', 'image_url']
+data_url_prefixes=['data:image/png;base64,iVBORw0K', 'data:image/png;base64,iVBORw0K']
+api_status=SKIPPED
+未发送网络请求

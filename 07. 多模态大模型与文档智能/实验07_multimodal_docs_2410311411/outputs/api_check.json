@@ -1,0 +1,26 @@
+{
+  "payloads": 2,
+  "message_roles": [
+    "system",
+    "user"
+  ],
+  "content_types": [
+    "text",
+    "image_url"
+  ],
+  "data_url_prefixes": [
+    "data:image/png;base64,iVBORw0K",
+    "data:image/png;base64,iVBORw0K"
+  ],
+  "data_url_lengths": [
+    62486,
+    56350
+  ],
+  "api_status": "SKIPPED",
+  "message": "未配置视觉模型凭据，未发送网络请求",
+  "missing_variables": [
+    "VLM_API_KEY",
+    "VLM_BASE_URL",
+    "VLM_MODEL"
+  ]
+}

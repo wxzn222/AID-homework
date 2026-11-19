@@ -1,0 +1,54 @@
+[
+  {
+    "file": "receipt_01.png",
+    "document_type": "receipt",
+    "invoice_no": "R-2026-001",
+    "course_name": null,
+    "date": "2026-09-01",
+    "vendor": "CAMPUS MART",
+    "teacher": null,
+    "total": "58.60",
+    "time": null,
+    "currency": "CNY",
+    "location": "BUILDING-A"
+  },
+  {
+    "file": "receipt_02.png",
+    "document_type": "receipt",
+    "invoice_no": "R-2026-002",
+    "course_name": null,
+    "date": "2026-09-02",
+    "vendor": "BYTE CAFE",
+    "teacher": null,
+    "total": "36.00",
+    "time": null,
+    "currency": "CNY",
+    "location": "LIBRARY-1F"
+  },
+  {
+    "file": "schedule_01.png",
+    "document_type": "course_schedule",
+    "invoice_no": null,
+    "course_name": "ARTIFICIAL INTELLIGENCE",
+    "date": "2026-09-03",
+    "vendor": null,
+    "teacher": "LI MING",
+    "total": null,
+    "time": "14:00-15:40",
+    "currency": null,
+    "location": "LAB-301"
+  },
+  {
+    "file": "schedule_02.png",
+    "document_type": "course_schedule",
+    "invoice_no": null,
+    "course_name": "COMPUTER VISION",
+    "date": "2026-09-05",
+    "vendor": null,
+    "teacher": "ZHANG WEI",
+    "total": null,
+    "time": "09:00-10:40",
+    "currency": null,
+    "location": "LAB-205"
+  }
+]

@@ -1,0 +1,17 @@
+﻿PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\evaluate.py
+{
+  "documents": 4,
+  "expected_fields": 26,
+  "field_accuracy": 1.0,
+  "completeness": 1.0,
+  "format_validity": 1.0,
+  "hallucinated_fields": 0,
+  "errors": []
+}
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\student_identity.py --show --stage "DOCUMENT_EVALUATION"
+STUDENT_ID=2410311411
+EXPERIMENT_ID=07
+STAGE=DOCUMENT_EVALUATION
+IDENTITY_CODE=4DD0B43E2C40
+REGISTERED_AT=2026-11-19T16:02:49+08:00
+CAPTURED_AT=2026-11-19T16:07:28+08:00

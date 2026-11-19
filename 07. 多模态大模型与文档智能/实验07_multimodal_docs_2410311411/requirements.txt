@@ -1,0 +1,6 @@
+pillow==12.3.0
+rapidocr==3.9.2
+onnxruntime==1.29.0
+pydantic==2.13.4
+openai==3.3.1
+psutil==7.2.2

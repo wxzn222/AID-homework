@@ -1,0 +1,3 @@
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\parser_smoke.py
+receipt 58.60 BUILDING-A
+地点 BUILDING-A，总额 58.60 CNY。 3

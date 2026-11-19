@@ -1,0 +1,106 @@
+{
+  "engine": "RapidOCR",
+  "engine_init_seconds": 0.505,
+  "rss_before_mb": 77.469,
+  "rss_after_mb": 131.59,
+  "max_observed_rss_mb": 145.168,
+  "onnx_device": "CPU",
+  "onnx_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "documents": [
+    {
+      "file": "receipt_01.png",
+      "texts": [
+        "DOCUMENT INTELLIGENCE LAB",
+        "DOCUMENT TYPE: RECEIPT",
+        "INVOICE NO: R-2026-001",
+        "DATE: 2026-09-01",
+        "VENDOR: CAMPUS MART",
+        "TOTAL: 58.60",
+        "CURRENCY: CNY",
+        "LOCATION: BUILDING-A"
+      ],
+      "scores": [
+        0.98506,
+        0.99289,
+        0.99866,
+        0.98993,
+        0.98855,
+        0.98358,
+        0.98536,
+        0.99778
+      ],
+      "seconds": 0.771
+    },
+    {
+      "file": "receipt_02.png",
+      "texts": [
+        "DOCUMENT INTELLIGENCE LAB",
+        "DOCUMENT TYPE: RECEIPT",
+        "INVOICE NO: R-2026-002",
+        "DATE: 2026-09-02",
+        "VENDOR: BYTE CAFE",
+        "TOTAL: 36.00",
+        "CURRENCY: CNY",
+        "LOCATION: LIBRARY-1F"
+      ],
+      "scores": [
+        0.98506,
+        0.99289,
+        0.99956,
+        0.99425,
+        0.96506,
+        0.98117,
+        0.98776,
+        0.98093
+      ],
+      "seconds": 0.51
+    },
+    {
+      "file": "schedule_01.png",
+      "texts": [
+        "DOCUMENT INTELLIGENCE LAB",
+        "DOCUMENT TYPE: COURSE SCHEDULE",
+        "COURSE NAME: ARTIFICIAL INTELLIGENCE",
+        "DATE: 2026-09-03",
+        "TEACHER: LI MING",
+        "TIME: 14:00-15:40",
+        "LOCATION: LAB-301"
+      ],
+      "scores": [
+        0.98195,
+        0.9896,
+        0.99192,
+        0.98475,
+        0.97429,
+        0.97608,
+        0.9838
+      ],
+      "seconds": 0.692
+    },
+    {
+      "file": "schedule_02.png",
+      "texts": [
+        "DOCUMENT INTELLIGENCE LAB",
+        "DOCUMENT TYPE: COURSE SCHEDULE",
+        "COURSE NAME: COMPUTER VISION",
+        "DATE: 2026-09-05",
+        "TEACHER: ZHANG WEI",
+        "TIME:09:00-10:40",
+        "LOCATION: LAB-205"
+      ],
+      "scores": [
+        0.98246,
+        0.99911,
+        0.99925,
+        0.98539,
+        0.98345,
+        0.99995,
+        0.98113
+      ],
+      "seconds": 0.693
+    }
+  ]
+}

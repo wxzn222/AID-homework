@@ -17,3 +17,10 @@ Desktop.ini
 **/data/
 **/hf_cache/
 **/hf-cache/
+
+# 实验 07 的合成图像是必交实验产物，按精确路径保留
+!07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/
+!07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/raw/
+!07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/raw/*.png
+!07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/preprocessed/
+!07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/preprocessed/*.png

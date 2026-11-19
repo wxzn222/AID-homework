@@ -1,0 +1,24 @@
+﻿PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\student_identity.py --show --stage "ENV_CHECK"
+STUDENT_ID=2410311411
+EXPERIMENT_ID=07
+STAGE=ENV_CHECK
+IDENTITY_CODE=4DD0B43E2C40
+REGISTERED_AT=2026-11-19T16:02:49+08:00
+CAPTURED_AT=2026-11-19T16:06:55+08:00
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe .\environment_report.py
+PYTHON=3.12.13
+EXECUTABLE=D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411\.venv\Scripts\python.exe
+PLATFORM=Windows-11-10.0.26200-SP0
+CPU_PHYSICAL_CORES=8
+CPU_LOGICAL_CORES=16
+RAM_GIB=27.8
+PIL=12.3.0
+PYDANTIC=2.13.4
+ONNXRUNTIME=1.29.0
+RAPIDOCR=3.9.2
+OPENAI=3.3.1
+PSUTIL=7.2.2
+ONNX_DEVICE=CPU
+PROVIDERS=AzureExecutionProvider,CPUExecutionProvider
+PS D:\计算智能\07. 多模态大模型与文档智能\实验07_multimodal_docs_2410311411> .\.venv\Scripts\python.exe -m pip check
+No broken requirements found.

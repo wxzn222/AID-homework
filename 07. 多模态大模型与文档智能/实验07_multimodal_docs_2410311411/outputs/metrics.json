@@ -1,0 +1,9 @@
+{
+  "documents": 4,
+  "expected_fields": 26,
+  "field_accuracy": 1.0,
+  "completeness": 1.0,
+  "format_validity": 1.0,
+  "hallucinated_fields": 0,
+  "errors": []
+}
