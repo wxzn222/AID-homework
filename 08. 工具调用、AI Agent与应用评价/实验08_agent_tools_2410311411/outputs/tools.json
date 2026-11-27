@@ -1,0 +1,115 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "safe_calculator",
+      "description": "计算只含数字、括号和基本算术运算符的表达式。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "expression": {
+            "maxLength": 120,
+            "minLength": 1,
+            "title": "Expression",
+            "type": "string"
+          }
+        },
+        "required": [
+          "expression"
+        ],
+        "title": "CalculatorArgs",
+        "type": "object"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "query_sales_csv",
+      "description": "只读查询 data 目录中的小型销售 CSV，可筛选、计数和数值聚合。",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "filename": {
+            "maxLength": 80,
+            "pattern": "^[\\w.-]+\\.csv$",
+            "title": "Filename",
+            "type": "string"
+          },
+          "operation": {
+            "enum": [
+              "filter",
+              "count",
+              "sum",
+              "mean",
+              "min",
+              "max"
+            ],
+            "title": "Operation",
+            "type": "string"
+          },
+          "target_column": {
+            "anyOf": [
+              {
+                "maxLength": 40,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Target Column"
+          },
+          "where_column": {
+            "anyOf": [
+              {
+                "maxLength": 40,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Where Column"
+          },
+          "where_value": {
+            "anyOf": [
+              {
+                "maxLength": 80,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Where Value"
+          },
+          "select_columns": {
+            "items": {
+              "type": "string"
+            },
+            "maxItems": 5,
+            "title": "Select Columns",
+            "type": "array"
+          },
+          "limit": {
+            "default": 10,
+            "maximum": 20,
+            "minimum": 1,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "filename",
+          "operation"
+        ],
+        "title": "CSVQueryArgs",
+        "type": "object"
+      }
+    }
+  }
+]

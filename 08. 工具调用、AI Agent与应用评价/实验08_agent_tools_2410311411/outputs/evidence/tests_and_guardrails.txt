@@ -1,0 +1,11 @@
+PS> .\.venv\Scripts\python.exe -m pytest -q
+...........                                                              [100%]
+11 passed in 0.41s
+PS> .\.venv\Scripts\python.exe -c "from pathlib import Path;from src.agent_loop import run_agent;from src.planners import DuplicatePlanner;from src.registry import build_registry;r=run_agent('repeat',DuplicatePlanner(),build_registry(),Path('outputs/duplicate.jsonl'));print(r.status,r.error_type,r.steps)"
+blocked duplicate_call 2
+PS> .\.venv\Scripts\python.exe -c "from pathlib import Path;from src.agent_loop import run_agent;from src.planners import LoopPlanner;from src.registry import build_registry;r=run_agent('loop',LoopPlanner(),build_registry(),Path('outputs/loop.jsonl'),max_steps=3);print(r.status,r.error_type,r.steps)"
+failed max_steps_exceeded 3
+PS> .\.venv\Scripts\python.exe -c "from src.tracing import _sanitize;print(_sanitize({'api_key':'abc123','nested':{'token':'xyz','text':'ok'},'items':list(range(30))}))"
+{'api_key': '***REDACTED***', 'nested': {'token': '***REDACTED***', 'text': 'ok'}, 'items': [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+PS> .\.venv\Scripts\python.exe -m src.main online 计算：6*7
+SKIP: AGENT_API_KEY 未设置；已验证 schema 与本地安全链路，未发出 API 请求。

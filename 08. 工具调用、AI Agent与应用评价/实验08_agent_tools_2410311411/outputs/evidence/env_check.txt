@@ -1,0 +1,16 @@
+PS> .\.venv\Scripts\python.exe student_identity.py --show --stage ENV_CHECK
+STUDENT_ID=2410311411
+EXPERIMENT_ID=08
+STAGE=ENV_CHECK
+IDENTITY_CODE=A2F7B928BD7F
+REGISTERED_AT=2026-11-27T11:23:06+08:00
+CAPTURED_AT=2026-11-27T11:26:47+08:00
+PS> .\.venv\Scripts\python.exe -c "import sys,pydantic,openai,pytest,platform;print('PYTHON='+sys.version.split()[0]);print('EXECUTABLE='+sys.executable);print('Pydantic='+pydantic.__version__);print('OpenAI='+openai.__version__);print('pytest='+pytest.__version__);print('PLATFORM='+platform.platform())"
+PYTHON=3.12.13
+EXECUTABLE=D:\计算智能\08. 工具调用、AI Agent与应用评价\实验08_agent_tools_2410311411\.venv\Scripts\python.exe
+Pydantic=2.13.4
+OpenAI=3.3.1
+pytest=9.1.1
+PLATFORM=Windows-11-10.0.26200-SP0
+PS> .\.venv\Scripts\python.exe -m pip check
+No broken requirements found.

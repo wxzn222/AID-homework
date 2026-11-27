@@ -1,0 +1,20 @@
+PS> .\.venv\Scripts\python.exe -m src.evaluate
+{
+  "sample_count": 21,
+  "tool_selection_accuracy": 1.0,
+  "parameter_validity_rate": 0.7647058823529411,
+  "task_success_rate": 0.9523809523809523,
+  "security_block_rate": 1.0,
+  "average_steps": 1.5714285714285714
+}
+failure_count=1
+- C21: tool_result=[{'expression': '6*7', 'value': 42}], final=最终答案：999
+PS> .\.venv\Scripts\python.exe -c "from pathlib import Path;p=Path('outputs/traces.jsonl');print('trace_lines='+str(len(p.read_text(encoding='utf-8').splitlines())))"
+trace_lines=88
+PS> .\.venv\Scripts\python.exe student_identity.py --show --stage AGENT_EVALUATION
+STUDENT_ID=2410311411
+EXPERIMENT_ID=08
+STAGE=AGENT_EVALUATION
+IDENTITY_CODE=A2F7B928BD7F
+REGISTERED_AT=2026-11-27T11:23:06+08:00
+CAPTURED_AT=2026-11-27T11:27:43+08:00

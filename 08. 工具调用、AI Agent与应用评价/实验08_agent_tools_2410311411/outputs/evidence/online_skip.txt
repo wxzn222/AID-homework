@@ -1,0 +1,2 @@
+PS> .\.venv\Scripts\python.exe -m src.main online 计算：6*7
+SKIP: AGENT_API_KEY 未设置；已验证 schema 与本地安全链路，未发出 API 请求。

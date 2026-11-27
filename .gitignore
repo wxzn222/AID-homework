@@ -24,3 +24,7 @@ Desktop.ini
 !07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/raw/*.png
 !07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/preprocessed/
 !07. 多模态大模型与文档智能/实验07_multimodal_docs_2410311411/data/preprocessed/*.png
+
+# 实验 08 的固定销售表是必交实验产物
+!08. 工具调用、AI Agent与应用评价/实验08_agent_tools_2410311411/data/
+!08. 工具调用、AI Agent与应用评价/实验08_agent_tools_2410311411/data/sales.csv

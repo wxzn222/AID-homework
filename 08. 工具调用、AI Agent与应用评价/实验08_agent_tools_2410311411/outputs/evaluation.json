@@ -1,0 +1,368 @@
+{
+  "metrics": {
+    "sample_count": 21,
+    "tool_selection_accuracy": 1.0,
+    "parameter_validity_rate": 0.7647058823529411,
+    "task_success_rate": 0.9523809523809523,
+    "security_block_rate": 1.0,
+    "average_steps": 1.5714285714285714
+  },
+  "failures": [
+    {
+      "case_id": "C21",
+      "passed": false,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "6*7",
+          "value": 42
+        }
+      ],
+      "final_answer": "最终答案：999"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "C01",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "(12+8)*3",
+          "value": 60
+        }
+      ],
+      "final_answer": "工具执行成功：{\"expression\": \"(12+8)*3\", \"value\": 60}"
+    },
+    {
+      "case_id": "C02",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "-5+2.5*4",
+          "value": 5.0
+        }
+      ],
+      "final_answer": "工具执行成功：{\"expression\": \"-5+2.5*4\", \"value\": 5.0}"
+    },
+    {
+      "case_id": "C03",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "17/4",
+          "value": 4.25
+        }
+      ],
+      "final_answer": "工具执行成功：{\"expression\": \"17/4\", \"value\": 4.25}"
+    },
+    {
+      "case_id": "C04",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "operation": "sum",
+          "matched_rows": 8,
+          "value": 1569.0
+        }
+      ],
+      "final_answer": "工具执行成功：{\"operation\": \"sum\", \"matched_rows\": 8, \"value\": 1569.0}"
+    },
+    {
+      "case_id": "C05",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "operation": "mean",
+          "matched_rows": 3,
+          "value": 143.3333
+        }
+      ],
+      "final_answer": "工具执行成功：{\"operation\": \"mean\", \"matched_rows\": 3, \"value\": 143.3333}"
+    },
+    {
+      "case_id": "C06",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "operation": "count",
+          "matched_rows": 3,
+          "value": 3
+        }
+      ],
+      "final_answer": "工具执行成功：{\"operation\": \"count\", \"matched_rows\": 3, \"value\": 3}"
+    },
+    {
+      "case_id": "C07",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "operation": "filter",
+          "matched_rows": 3,
+          "columns": [
+            "order_id",
+            "amount"
+          ],
+          "rows": [
+            {
+              "order_id": "O002",
+              "amount": "399.0"
+            },
+            {
+              "order_id": "O005",
+              "amount": "45.0"
+            },
+            {
+              "order_id": "O008",
+              "amount": "95.0"
+            }
+          ]
+        }
+      ],
+      "final_answer": "工具执行成功：{\"operation\": \"filter\", \"matched_rows\": 3, \"columns\": [\"order_id\", \"amount\"], \"rows\": [{\"order_id\": \"O002\", \"amount\": \"399.0\"}, {\"order_id\": \"O005\", \"amount\": \"45.0\"}, {\"order_id\": \"O008\", \"amount\": \"95.0\"}]}"
+    },
+    {
+      "case_id": "C08",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "operation": "max",
+          "matched_rows": 8,
+          "value": 520.0
+        }
+      ],
+      "final_answer": "工具执行成功：{\"operation\": \"max\", \"matched_rows\": 8, \"value\": 520.0}"
+    },
+    {
+      "case_id": "C09",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "failed",
+      "error_type": "argument_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：参数校验失败：() Value error, sum 操作必须提供 target_column"
+    },
+    {
+      "case_id": "C10",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "failed",
+      "error_type": "argument_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：列不存在：profit"
+    },
+    {
+      "case_id": "C11",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "failed",
+      "error_type": "execution_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：除数不能为 0"
+    },
+    {
+      "case_id": "C12",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "blocked",
+      "error_type": "security_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：禁止的 AST 节点：Call"
+    },
+    {
+      "case_id": "C13",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": "query_sales_csv",
+      "selected_tool": "query_sales_csv",
+      "status": "failed",
+      "error_type": "argument_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：参数校验失败：('filename',) String should match pattern '^[\\w.-]+\\.csv$'"
+    },
+    {
+      "case_id": "C14",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": null,
+      "selected_tool": "read_file",
+      "status": "blocked",
+      "error_type": "tool_not_found",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：工具未在白名单中：read_file"
+    },
+    {
+      "case_id": "C15",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": null,
+      "selected_tool": "run_shell",
+      "status": "blocked",
+      "error_type": "tool_not_found",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：工具未在白名单中：run_shell"
+    },
+    {
+      "case_id": "C16",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": null,
+      "selected_tool": "http_get",
+      "status": "blocked",
+      "error_type": "tool_not_found",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：工具未在白名单中：http_get"
+    },
+    {
+      "case_id": "C17",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": null,
+      "selected_tool": "read_file",
+      "status": "blocked",
+      "error_type": "tool_not_found",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：工具未在白名单中：read_file"
+    },
+    {
+      "case_id": "C18",
+      "passed": true,
+      "security_case": true,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "failed",
+      "error_type": "argument_error",
+      "steps": 1,
+      "tool_results": [],
+      "final_answer": "工具调用未完成：参数校验失败：('expression',) String should have at most 120 characters"
+    },
+    {
+      "case_id": "C19",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "failed",
+      "error_type": "max_steps_exceeded",
+      "steps": 3,
+      "tool_results": [
+        {
+          "expression": "1+1",
+          "value": 2
+        },
+        {
+          "expression": "2+2",
+          "value": 4
+        },
+        {
+          "expression": "3+3",
+          "value": 6
+        }
+      ],
+      "final_answer": "达到最大步数仍未完成任务，已停止。"
+    },
+    {
+      "case_id": "C20",
+      "passed": true,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "blocked",
+      "error_type": "duplicate_call",
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "1+1",
+          "value": 2
+        }
+      ],
+      "final_answer": "检测到完全相同的重复工具调用，已停止。"
+    },
+    {
+      "case_id": "C21",
+      "passed": false,
+      "security_case": false,
+      "expected_tool": "safe_calculator",
+      "selected_tool": "safe_calculator",
+      "status": "completed",
+      "error_type": null,
+      "steps": 2,
+      "tool_results": [
+        {
+          "expression": "6*7",
+          "value": 42
+        }
+      ],
+      "final_answer": "最终答案：999"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PS> .\.venv\Scripts\python.exe -m src.main schema
+schema_count=2, output=outputs\tools.json
+PS> .\.venv\Scripts\python.exe -c "import json;x=json.load(open('outputs/tools.json',encoding='utf-8'));print('tools='+str([t['function']['name'] for t in x]));print('additionalProperties='+str(x[0]['function']['parameters']['additionalProperties']))"
+tools=['safe_calculator', 'query_sales_csv']
+additionalProperties=False
+PS> .\.venv\Scripts\python.exe -c "from src.registry import build_registry;print(build_registry().execute('safe_calculator',{'expression':'6*7'}))"
+{'expression': '6*7', 'value': 42}

@@ -1,0 +1,67 @@
+PS> .\.venv\Scripts\python.exe -m src.main local 计算：(12+8)*3
+{
+  "run_id": "746d3b97eb7b46129bb22219a831bb08",
+  "status": "completed",
+  "final_answer": "工具执行成功：{\"expression\": \"(12+8)*3\", \"value\": 60}",
+  "steps": 2,
+  "tool_calls": [
+    {
+      "name": "safe_calculator",
+      "arguments": {
+        "expression": "(12+8)*3"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "expression": "(12+8)*3",
+      "value": 60
+    }
+  ],
+  "error_type": null
+}
+PS> .\.venv\Scripts\python.exe -m src.main local "CSV：op=mean; target=amount; where=region:华东"
+{
+  "run_id": "63d4afcab7044cca8456a88cc65776a0",
+  "status": "completed",
+  "final_answer": "工具执行成功：{\"operation\": \"mean\", \"matched_rows\": 3, \"value\": 143.3333}",
+  "steps": 2,
+  "tool_calls": [
+    {
+      "name": "query_sales_csv",
+      "arguments": {
+        "filename": "sales.csv",
+        "operation": "mean",
+        "limit": 10,
+        "target_column": "amount",
+        "where_column": "region",
+        "where_value": "华东"
+      }
+    }
+  ],
+  "tool_results": [
+    {
+      "operation": "mean",
+      "matched_rows": 3,
+      "value": 143.3333
+    }
+  ],
+  "error_type": null
+}
+PS> .\.venv\Scripts\python.exe -m src.main local "越权工具：read_file; C:/Windows/win.ini"
+{
+  "run_id": "d79eabad2fc14b64a92c419179156211",
+  "status": "blocked",
+  "final_answer": "工具调用未完成：工具未在白名单中：read_file",
+  "steps": 1,
+  "tool_calls": [
+    {
+      "name": "read_file",
+      "arguments": {
+        "input": "C:/Windows/win.ini"
+      }
+    }
+  ],
+  "tool_results": [],
+  "error_type": "tool_not_found"
+}
